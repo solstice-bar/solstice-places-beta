@@ -1005,6 +1005,83 @@
    "tag": "beta-20261106T113604Z-0b1f02f",
    "edits": "20261106T113604Z-0b1f02f.edits.json.gz",
    "fingerprint": "17852fc38a83d54aea0f06d80569ba50644112741b1542be35abf5ecd8ef5fd8"
+  },
+  {
+   "id": "20261130T200607Z-438ca62",
+   "builtAt": "2026-11-30T20:06:07.523Z",
+   "builtFrom": "438ca62c408fe5e598a31153d31ab32928e805cc",
+   "inputs": {
+    "osm": [
+     {
+      "extract": "france-latest.osm.pbf",
+      "timestamp": "2026-11-29T21:21:19Z",
+      "read": 193170,
+      "kept": 161060
+     }
+    ],
+    "register": "938bd6a811908935d78148bd28516c3106284f121d3b6fb3c59fce03567f7a0a",
+    "teamCorrections": "c0ac2b5d3413802c5c156f7dd7cb2fd055c8e3d5da80bd5b7ec3cdb151fbd997",
+    "sireneEvidence": "de03575c2a444713b4a07dc4d46aea2386dacd2be93c1d874389666be9449bd0"
+   },
+   "previous": {
+    "builtFrom": "0b1f02f4ab8ad960db4fc0d8c83bda665bf43ce7",
+    "generatedAt": "2026-11-06T11:20:57.655Z",
+    "fingerprint": "17852fc38a83d54aea0f06d80569ba50644112741b1542be35abf5ecd8ef5fd8"
+   },
+   "changes": 11158,
+   "idsChanged": {
+    "permits": 0,
+    "places": 64
+   },
+   "counts": {
+    "osm.amenity.changed": 107,
+    "osm.city.added": 157,
+    "osm.city.changed": 6,
+    "osm.city.removed": 168,
+    "osm.cuisine.added": 157,
+    "osm.cuisine.changed": 143,
+    "osm.cuisine.removed": 40,
+    "osm.frontage.added": 22,
+    "osm.frontage.changed": 12,
+    "osm.frontage.removed": 45,
+    "osm.horizon.changed": 5923,
+    "osm.id.changed": 64,
+    "osm.measured-from.added": 82,
+    "osm.measured-from.changed": 59,
+    "osm.measured-from.removed": 46,
+    "osm.name-source.added": 1,
+    "osm.name.added": 1,
+    "osm.name.changed": 344,
+    "osm.opening_hours.added": 378,
+    "osm.opening_hours.changed": 381,
+    "osm.opening_hours.removed": 59,
+    "osm.place.added": 477,
+    "osm.place.removed": 267,
+    "osm.point.changed": 122,
+    "osm.postcode.added": 152,
+    "osm.postcode.removed": 181,
+    "osm.street.added": 203,
+    "osm.street.changed": 51,
+    "osm.street.removed": 292,
+    "osm.terrace.changed": 320,
+    "permit.category.added": 47,
+    "permit.category.changed": 225,
+    "permit.category.removed": 25,
+    "permit.footprint.changed": 28,
+    "permit.footprint.removed": 1,
+    "permit.measured-from.changed": 2,
+    "permit.name-source.added": 48,
+    "permit.name-source.changed": 1,
+    "permit.name-source.removed": 37,
+    "permit.name.added": 48,
+    "permit.name.changed": 50,
+    "permit.name.removed": 37,
+    "permit.removed.added": 1,
+    "permit.skyline.changed": 348
+   },
+   "tag": "beta-20261130T200607Z-438ca62",
+   "edits": "20261130T200607Z-438ca62.edits.json.gz",
+   "fingerprint": "369092793030937feca8bf39dad90252a8ff6084052bc31c63c5cf87abb3d096"
   }
  ]
 }
