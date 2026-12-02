@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T19:06:28.177Z",
+ "generatedAt": "2026-12-02T14:04:23.287Z",
  "prod": "https://solstice-bar.github.io/solstice-places/v1",
  "rows": [
   {
@@ -30,33 +30,34 @@
    "key": "names.sireneA",
    "label": "register names by SIRENE rule A",
    "prod": 783,
-   "beta": 781,
-   "change": -0.002554278416347382,
+   "beta": 782,
+   "change": -0.001277139208173691,
    "state": "ok"
   },
   {
    "key": "names.sireneC",
    "label": "register names by SIRENE rule C",
    "prod": 355,
-   "beta": 356,
-   "change": 0.0028169014084507044,
+   "beta": 361,
+   "change": 0.016901408450704224,
    "state": "ok"
   },
   {
    "key": "names.total",
    "label": "register names",
    "prod": 12169,
-   "beta": 12230,
-   "change": 0.0050127372832607445,
+   "beta": 12275,
+   "change": 0.008710658229928506,
    "state": "ok"
   },
   {
    "key": "places.frontage",
    "label": "OSM places with a street number",
    "prod": 16559,
-   "beta": 16588,
-   "change": 0.0017513134851138354,
-   "state": "ok"
+   "beta": 13319,
+   "change": -0.19566398937133886,
+   "state": "expected",
+   "reason": "Counts the places given a house number by the BAN, which is asked only for places without one in OSM. Since 8dd96d5 the tiles read contact:housenumber/contact:street when addr:* is absent (French mappers moved ~7,900 Paris addresses there), so ~3,200 places carry OSM's number and no longer need the BAN's: fewer BAN numbers, not fewer numbers. Passes until production has a build with contact:*."
   },
   {
    "key": "places.skyline",

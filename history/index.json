@@ -1221,6 +1221,58 @@
    "tag": "beta-20261201T190653Z-87c8ca7",
    "edits": "20261201T190653Z-87c8ca7.edits.json.gz",
    "fingerprint": "e1551fe00c28d23b59951c6da24e69c08cf59bdbe37dd5276cde3b5b85ea2751"
+  },
+  {
+   "id": "20261202T140444Z-37c17f1",
+   "builtAt": "2026-12-02T14:04:44.910Z",
+   "builtFrom": "37c17f1dfa9eff49023f90f6bfd24b2f119fbc6b",
+   "inputs": {
+    "osm": [
+     {
+      "extract": "france-latest.osm.pbf",
+      "timestamp": "2026-11-29T21:21:19Z",
+      "read": 193170,
+      "kept": 161060
+     }
+    ],
+    "register": "938bd6a811908935d78148bd28516c3106284f121d3b6fb3c59fce03567f7a0a",
+    "teamCorrections": "d94195ac98a7853ff0e4871051f8a77115a5caca183406765c2926ddc15c0303",
+    "sireneEvidence": "de03575c2a444713b4a07dc4d46aea2386dacd2be93c1d874389666be9449bd0"
+   },
+   "previous": {
+    "builtFrom": "87c8ca7748103c7721778e88884c56fcd3eca0d2",
+    "generatedAt": "2026-12-01T19:05:59.610Z",
+    "fingerprint": "e1551fe00c28d23b59951c6da24e69c08cf59bdbe37dd5276cde3b5b85ea2751"
+   },
+   "changes": 36507,
+   "idsChanged": {
+    "permits": 0,
+    "places": 19
+   },
+   "counts": {
+    "osm.amenity.changed": 12,
+    "osm.city.added": 8357,
+    "osm.city.changed": 3,
+    "osm.cuisine.changed": 1,
+    "osm.frontage.removed": 3269,
+    "osm.horizon.changed": 18,
+    "osm.id.changed": 19,
+    "osm.measured-from.changed": 8,
+    "osm.name.changed": 2,
+    "osm.opening_hours.changed": 5,
+    "osm.point.changed": 10,
+    "osm.postcode.added": 8585,
+    "osm.postcode.changed": 1,
+    "osm.street.added": 16038,
+    "osm.street.changed": 7,
+    "permit.name-source.added": 45,
+    "permit.name-source.changed": 69,
+    "permit.name.added": 45,
+    "permit.name.changed": 13
+   },
+   "tag": "beta-20261202T140444Z-37c17f1",
+   "edits": "20261202T140444Z-37c17f1.edits.json.gz",
+   "fingerprint": "3a9fba119be972c624aaea665c790d5f3c079f8e9c5a39f90ccefa442660fc6c"
   }
  ]
 }
