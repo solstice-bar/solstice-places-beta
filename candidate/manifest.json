@@ -1,7 +1,7 @@
 {
  "builtFrom": "b691d7de647b53d4b50792a1bd33c4e98dd7b067+candidate",
  "generatedAt": "2026-12-07T15:09:25.137Z",
- "fingerprint": "5270d011ad3e12b60cafe20d77267d41122468ed26105c70782a272102970d1c",
+ "fingerprint": "c82d672a94595ac3693e895c5b95e05490fc11620eb1ac8395aa226894b06a11",
  "files": {
   "v1/10/497/353.json": "89783e54e72a5e87ca7d9cf662c5a11323d28c74e5429cdff988f069580fdfe0",
   "v1/10/497/354.json": "92843ab0dc05950811312c16856aa6f3bc68a235de5e4ad1933d89d36ae32a2c",
@@ -877,8 +877,8 @@
   "v1/10/539/378.json": "cea0f9742ad84b1092ce1cd361f8539feefda3a1153b9aa9e1e0e7e88bc47ab8",
   "v1/10/539/379.json": "f73efc94655724cf6cb7d98dca339b35e63b63dd96ca8fe3c6405018b65af3e0",
   "v1/address-points.json": "ae17c4f42e562870145e46eb82a1f0dc5d16473cd329fcf3ec7cbebbc6b4d927",
-  "v1/build-metrics.json": "68e6c36553b6a2bd8740ce63ff3d67a12c4b42bc09b5892d214d9eb136f2e940",
-  "v1/ground-truth-check.json": "e5aa3310adef522ef859e48d5255c621321c74b3a03f2bfcb99ac72980008310",
+  "v1/build-metrics.json": "15497c1e0a7549b5cf413262dcdcd6a1adf34b405ba50bdb7ef3ea6ec144cf10",
+  "v1/ground-truth-check.json": "595459a61e8c0b86d18c1d163a0f6ff6c07cced70d0f4e1ca91f49b140f9ce9e",
   "v1/index.json": "1969a675daa1d3ddc9f7179b6d2f99d598cd95526917c4958fd08cd32bca1952",
   "v1/lab/15/16331/11808.json": "380f33c0e8b99b3443bac1632d3e6d8e1c9c8a059113bdb188429a967f25dd6d",
   "v1/lab/15/16332/11808.json": "01bd86dd018d6b98e3ae5afc4146b5ae569144c11665a698c83ecaa4bb65ca1c",
@@ -1192,6 +1192,6 @@
   "v1/quarantine.json": "3b1b33c3e6a5ced393dcc4e922e3c4be495f2e0c8bc30944088be01118c34234",
   "v1/register-categories.json": "64931b23a1ad9d53b01ab25a951e898194c23d78bdcc61c1a7172ed83c439839",
   "v1/register-horizons.json": "6dcbe42c1aac86e379f09a99475e445717a278f3a514bbfed5f2b4d39e12a26f",
-  "v1/release-state.json": "3db933564ecc8eda7b8c3e8249364201fa42cf00cd0a60493be221315643d383"
+  "v1/release-state.json": "9ba94924bb3c4c9c4b2fefb031b901381b9a6102fd10ba5ade6acd46290faf2f"
  }
 }
