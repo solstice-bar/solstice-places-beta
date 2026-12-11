@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T18:48:51.934Z",
+ "generatedAt": "2026-12-07T17:56:22.034Z",
  "prod": "https://solstice-bar.github.io/solstice-places/v1",
  "rows": [
   {
@@ -62,24 +62,24 @@
    "key": "places.skyline",
    "label": "OSM places with a skyline",
    "prod": 159559,
-   "beta": 156936,
-   "change": -0.0164390601595648,
+   "beta": 159559,
+   "change": 0,
    "state": "ok"
   },
   {
    "key": "places.terrace",
    "label": "OSM places with a terrace",
    "prod": 31169,
-   "beta": 30659,
-   "change": -0.016362411370271744,
+   "beta": 31169,
+   "change": 0,
    "state": "ok"
   },
   {
    "key": "places.total",
    "label": "OSM places",
    "prod": 159564,
-   "beta": 156941,
-   "change": -0.016438545035220978,
+   "beta": 159564,
+   "change": 0,
    "state": "ok"
   },
   {
