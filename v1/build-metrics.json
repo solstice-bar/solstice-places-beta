@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-11T14:10:44.097Z",
+ "generatedAt": "2026-12-11T14:55:58.354Z",
  "prod": "https://solstice-bar.github.io/solstice-places/v1",
  "rows": [
   {
    "key": "lab.permits",
    "label": "footprints of register permits",
    "prod": 17393,
-   "beta": 17393,
-   "change": 0,
+   "beta": 17392,
+   "change": -0.00005749439429655609,
    "state": "ok"
   },
   {
