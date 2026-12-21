@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T15:26:07.422Z",
+ "generatedAt": "2026-12-21T10:11:33.398Z",
  "prod": "https://solstice-bar.github.io/solstice-places/v1",
  "rows": [
   {
@@ -14,8 +14,8 @@
    "key": "lab.places",
    "label": "OSM places measured on the pavement",
    "prod": 18884,
-   "beta": 18884,
-   "change": 0,
+   "beta": 18929,
+   "change": 0.002382969709807244,
    "state": "ok"
   },
   {
@@ -54,8 +54,8 @@
    "key": "places.frontage",
    "label": "OSM places with a street number",
    "prod": 13319,
-   "beta": 13319,
-   "change": 0,
+   "beta": 13322,
+   "change": 0.0002252421352954426,
    "state": "ok"
   },
   {
@@ -93,11 +93,10 @@
   {
    "key": "register.skylines",
    "label": "register skylines",
-   "prod": 24043,
+   "prod": 18814,
    "beta": 18814,
-   "change": -0.2174853387680406,
-   "state": "expected",
-   "reason": "Since feature/displays-no-sun (2026-12-17, the owner's rule after MIC MAC's toy display was drawn for its sun) the register's skylines are measured only for permits with somewhere to sit: the ~5,200 shop displays (ÉTALAGE) and counters (COMMERCE ACCESSOIRE), which the app shows with no terrace and no sun, no longer get one. Passes until production has a build with the rule."
+   "change": 0,
+   "state": "ok"
   }
  ],
  "pass": true,
