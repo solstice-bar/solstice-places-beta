@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T23:19:20.917Z",
+ "generatedAt": "2026-12-23T07:36:06.943Z",
  "prod": "https://solstice-bar.github.io/solstice-places/v1",
  "rows": [
   {
@@ -14,8 +14,8 @@
    "key": "lab.places",
    "label": "OSM places measured on the pavement",
    "prod": 18884,
-   "beta": 18947,
-   "change": 0.003336157593730142,
+   "beta": 18943,
+   "change": 0.003124338063969498,
    "state": "ok"
   },
   {
@@ -54,8 +54,8 @@
    "key": "places.frontage",
    "label": "OSM places with a street number",
    "prod": 13319,
-   "beta": 13322,
-   "change": 0.0002252421352954426,
+   "beta": 13323,
+   "change": 0.00030032284706059013,
    "state": "ok"
   },
   {
