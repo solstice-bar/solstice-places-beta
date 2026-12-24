@@ -2052,6 +2052,43 @@
    "tag": "beta-20261224T123225Z-b99bfc5",
    "edits": "20261224T123225Z-b99bfc5.edits.json.gz",
    "fingerprint": "8836d857085b19dd0f1dac050312ed3052624f01f180b96a9277218c3cddc6fb"
+  },
+  {
+   "id": "20261224T180313Z-6fcf863",
+   "builtAt": "2026-12-24T18:03:13.297Z",
+   "builtFrom": "6fcf863909b7a8f9480d79dd136fa854ac4501f1",
+   "inputs": {
+    "osm": [
+     {
+      "extract": "france-latest.osm.pbf",
+      "timestamp": "2026-11-29T21:21:19Z",
+      "read": 193170,
+      "kept": 161060
+     }
+    ],
+    "register": "938bd6a811908935d78148bd28516c3106284f121d3b6fb3c59fce03567f7a0a",
+    "teamCorrections": "9d0a07649cd89cad14867f025b9c4f5d53a2d8ee88acd8ebde63c2f7c8f3ca33",
+    "sireneEvidence": "1b6b4e6b0c0141f211dd10373946c1b781d4bce04015f262eea5d48aaa269e47"
+   },
+   "previous": {
+    "builtFrom": "b99bfc5a16b9d4c58b41b31657a714810bae5b52",
+    "generatedAt": "2026-12-24T12:07:42.036Z",
+    "fingerprint": "8836d857085b19dd0f1dac050312ed3052624f01f180b96a9277218c3cddc6fb"
+   },
+   "changes": 84,
+   "idsChanged": {
+    "permits": 0,
+    "places": 0
+   },
+   "counts": {
+    "osm.horizon.changed": 67,
+    "osm.measured-from.removed": 13,
+    "permit.name-source.added": 2,
+    "permit.name.added": 2
+   },
+   "tag": "beta-20261224T180313Z-6fcf863",
+   "edits": "20261224T180313Z-6fcf863.edits.json.gz",
+   "fingerprint": "21a145887fc3b2bb431e24e818c6fe2e25bc6e23fcfd4921950cf51ea264a305"
   }
  ]
 }

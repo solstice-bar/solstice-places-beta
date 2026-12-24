@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T12:31:59.419Z",
+ "generatedAt": "2026-12-24T18:02:42.019Z",
  "prod": "https://solstice-bar.github.io/solstice-places/v1",
  "rows": [
   {
@@ -14,8 +14,8 @@
    "key": "lab.places",
    "label": "OSM places measured on the pavement",
    "prod": 18884,
-   "beta": 18943,
-   "change": 0.003124338063969498,
+   "beta": 18930,
+   "change": 0.002435924592247405,
    "state": "ok"
   },
   {
@@ -46,8 +46,8 @@
    "key": "names.total",
    "label": "register names",
    "prod": 12301,
-   "beta": 12301,
-   "change": 0,
+   "beta": 12303,
+   "change": 0.00016258840744654907,
    "state": "ok"
   },
   {
