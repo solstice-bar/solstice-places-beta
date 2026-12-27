@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T21:39:26.976Z",
+ "generatedAt": "2026-12-27T12:25:58.913Z",
  "prod": "https://solstice-bar.github.io/solstice-places/v1",
  "rows": [
   {
@@ -46,8 +46,8 @@
    "key": "names.total",
    "label": "register names",
    "prod": 12301,
-   "beta": 12303,
-   "change": 0.00016258840744654907,
+   "beta": 12320,
+   "change": 0.001544589870742216,
    "state": "ok"
   },
   {
